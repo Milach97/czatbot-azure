@@ -7,3 +7,5 @@ __pycache__/
 
 # Pliki generowane przez skrypty
 *.wav
+
+.idea
